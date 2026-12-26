@@ -60,7 +60,7 @@ export function BookingsPage() {
                 setBookingState({status: 'ready', bookings});
             }
             })
-            .catch(error => {
+            .catch(() => {
                 if (isRequest) {
                     setBookingState({status: 'error'});
                 }
